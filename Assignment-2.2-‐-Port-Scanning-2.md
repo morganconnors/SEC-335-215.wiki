@@ -37,3 +37,26 @@
 
 ## Deliverable 7
 
+<img width="676" height="309" alt="image" src="https://github.com/user-attachments/assets/92799ed6-e87d-413d-a9a8-c39e954da7d5" />
+
+## Deliverable 8
+
+`sudo nmap -sV [ip] -p 135,139,445,3389`
+
+<img width="962" height="341" alt="image" src="https://github.com/user-attachments/assets/97771b7b-f4d6-4bc8-8f68-1776f0f7487d" />
+
+## Deliverable 9
+
+`sudo nmap -A [ip] -p 135,139,445,3389`
+
+<img width="1626" height="1013" alt="image" src="https://github.com/user-attachments/assets/833f0216-a335-4808-8f7f-a8922b16aef9" />
+
+## Deliverable 10
+
+Nmap wiki page can be found [here.](https://github.com/morganconnors/SEC-335-215/wiki/nmap)
+
+## Deliverable 11
+
+Reflection:
+
+I'll be honest, I've already used nmap and xfreerdp before so it wasn't that much of a learning experience. I don't usually need to use the `-p` flag though, so remembering that I could use commas was neat.
