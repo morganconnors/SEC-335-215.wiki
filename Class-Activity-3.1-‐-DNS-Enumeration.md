@@ -41,3 +41,8 @@ Part 2:
 ```
 cat dns-servers2.txt | awk '/open/{split($2,ip,"/"); print ip[1]":53"}'
 ```
+Screenshot:  
+<img width="543" height="69" alt="image" src="https://github.com/user-attachments/assets/3734d8c8-f8c0-4b4c-9929-c9a43b5229c7" />
+
+## Deliverable 6
+
