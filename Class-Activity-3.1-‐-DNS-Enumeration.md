@@ -68,7 +68,7 @@ awk '/\sIN\sA\s/ && !/AAAA/ {print $1 "," $5}' zt.txt | sed 's/\.$//'
 
 > Deliverable 8. You've already uploaded source code, make sure that you create a page on dns enumeration and link to your uploaded shell scripts and also create content on the other interactive commands you used in this lab. Provide a link to this content page.
 
-[DNS Enumeration](https://gitlab.morganconnors.dev/champlain-classes/sec-335/SEC-335/-/wikis/DNS-Enumeration)
+[DNS Enumeration](https://github.com/morganconnors/SEC-335-215/wiki/DNS-Enumeration)
 
 ## Deliverable 9
 
