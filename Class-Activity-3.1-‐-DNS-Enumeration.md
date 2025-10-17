@@ -46,3 +46,28 @@ Screenshot:
 
 ## Deliverable 6
 
+> Deliverable 6.  The following nmap command will use -sL (list targets) while specifying a dns server. See if you can do some magic with grep and cut or awk to produce output similar to the one below. Provide a screenshot showing your modified nmap run. Note, you may have different hosts listed as our target environment changes and grows over time.
+
+## Deliverable 7
+
+> Deliverable 7. zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address. Provide a screenshot similar to the one below. Note, the screenshot below is not quite perfect as not every host has an IP address.
+
+```
+awk '/\sIN\sA\s/ && !/AAAA/ {print $1 "," $5}' zt.txt | sed 's/\.$//'
+```
+
+<img width="756" height="583" alt="image" src="https://github.com/user-attachments/assets/c3c50602-7068-498a-9f03-bec3cc768fc6" />
+
+## Deliverable 8
+
+> Deliverable 8. You've already uploaded source code, make sure that you create a page on dns enumeration and link to your uploaded shell scripts and also create content on the other interactive commands you used in this lab. Provide a link to this content page.
+
+[DNS Enumeration](https://gitlab.morganconnors.dev/champlain-classes/sec-335/SEC-335/-/wikis/DNS-Enumeration)
+
+## Deliverable 9
+
+> Deliverable 9. Your chronological reflection should capture what you learned and wrote during this activity (you can link to things like your source code and your technical articles). Provide a link to your reflection entry.
+
+[Good examples - zonetransfer.me](https://digi.ninja/projects/zonetransferme.php)
+
+DNS enumeration is pretty useful for finding DNS entries and gathering information on targets. Using this with other recon to find domain names provides a pretty complete list of targets.
