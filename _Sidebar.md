@@ -1,9 +1,9 @@
-**Week 1**  
+**Week 2**  
 [Activity 2.1](https://github.com/morganconnors/SEC-335-215/wiki/Activity-2.1-%E2%80%90-Host-Discovery)  
 [Assignment 2.1](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-2.1-%E2%80%90-Port-Scanning-1)  
 [Assignment 2.2](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-2.2-%E2%80%90-Port-Scanning-2)  
 
-**Week 2**  
+**Week 3**  
 [Activity 3.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-3.1-%E2%80%90-DNS-Enumeration)  
 [Assignment 3.1](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-3.1-%E2%80%90-Powershell-and-DNS)  
 [Assignment 3.2](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-3.2-%E2%80%90-DNS-uses-TCP-and-UDP)  
