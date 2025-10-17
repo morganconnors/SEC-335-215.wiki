@@ -48,6 +48,12 @@ Screenshot:
 
 > Deliverable 6.  The following nmap command will use -sL (list targets) while specifying a dns server. See if you can do some magic with grep and cut or awk to produce output similar to the one below. Provide a screenshot showing your modified nmap run. Note, you may have different hosts listed as our target environment changes and grows over time.
 
+```
+nmap -sL 10.0.5.0/24 | awk '/Nmap scan report for/ && NF==6 {print $5, $6}'
+```
+
+<img width="821" height="69" alt="image" src="https://github.com/user-attachments/assets/958e329a-c303-4886-8be3-768c5f0a10b7" />
+
 ## Deliverable 7
 
 > Deliverable 7. zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address. Provide a screenshot similar to the one below. Note, the screenshot below is not quite perfect as not every host has an IP address.
