@@ -8,6 +8,10 @@
 [Assignment 3.1](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-3.1-%E2%80%90-Powershell-and-DNS)  
 [Assignment 3.2](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-3.2-%E2%80%90-DNS-uses-TCP-and-UDP)  
 
+**Week 4**  
+[Activity 4.1](https://github.com/morganconnors/SEC-335-215/wiki/Activity-4.1-%E2%80%90-Exploiting-Cupcake)  
+[Assignment 4.1](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-4.1-%E2%80%90-%22Hacking%22-Laws)
+
 **Extras**  
 [nmap](https://github.com/morganconnors/SEC-335-215/wiki/nmap)  
 [DNS Enumeration](https://github.com/morganconnors/SEC-335-215/wiki/DNS-Enumeration)  
