@@ -12,6 +12,11 @@
 [Activity 4.1](https://github.com/morganconnors/SEC-335-215/wiki/Activity-4.1-%E2%80%90-Exploiting-Cupcake)  
 [Assignment 4.1](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-4.1-%E2%80%90-%22Hacking%22-Laws)
 
+**Week 5**  
+[Assignment 5.1](https://github.com/morganconnors/SEC-335-215/wiki/Lab-5.1:-Password%E2%80%90Guessing)
+
+
+
 **Extras**  
 [nmap](https://github.com/morganconnors/SEC-335-215/wiki/nmap)  
 [DNS Enumeration](https://github.com/morganconnors/SEC-335-215/wiki/DNS-Enumeration)  
