@@ -41,14 +41,42 @@ hydra:
 <img width="1466" height="205" alt="image" src="https://github.com/user-attachments/assets/18d02c44-04ba-46f3-9e86-edec44310b67" />
 
 passwords:  
-pippin = adminPippin
-frodo = 
-bilbo = 
-samwise = 
+pippin = adminPippin  
+frodo = 1Brandywine  
+bilbo = Rivendell107  
+samwise = RosieRosie  
 
 ## Deliverable 6
+> Deliverable 6. Submit screenshots of your tool of choice reporting successful ssh password guesses of at least 3 member's linux accounts.
 
+ssh attempts:  
+<img width="1172" height="252" alt="image" src="https://github.com/user-attachments/assets/0becf0d3-f1c4-49e0-8e79-1d3f485ea0c6" />
+
+passwords:  
+peregrin.took = 28Peregrin  
+frodo.baggins = Strider2020  
+bilbo.baggins = Frodo2013  
+samwise.gamgee = Mallorn79   
 
 ## Deliverable 7
+> Deliverable 7. Journal. Create a content page on password guessing and cracking. Provide a link to the page. Make sure to include
+> 
+>     Notes on using CEWL
+>     Notes on using rsmanglier with parameters
+>     Make note of any issues and how they were resolved
+>     Notes on medusa, hydra, ncrack - whatever you used
+
+
 
 ## Deliverable 8
+> Deliverable 8. Reflection. This is a good time to reflect on your own passwords. Answer the following and provide a link (if your wiki is public, just answer in the submission rather than posting your weaknesses to the internet).  
+> 
+>     Are your own passwords guessable?
+>     Are they repeated over multiple systems and services?
+>     Are they included in lists such as rockyou?  
+>     How can you improve your password tradecraft?
+>     What are you doing right?
+
+No, my passwords aren't really guessable - they're all random and made by a password generator. They're mostly all different for different sites and services. They are definitely not in rockyou.txt and I don't think my "password tradecraft" needs to improved all that much.
+
+Currently, I have a main password manager account that I store most passwords in and anything that I need regularly I have memorized. I have 2fa w/ a hardware key on any website I think is important.
