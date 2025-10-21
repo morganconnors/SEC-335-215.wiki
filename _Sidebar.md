@@ -27,3 +27,4 @@
 **Extras**  
 [nmap](https://github.com/morganconnors/SEC-335-215/wiki/nmap)  
 [DNS Enumeration](https://github.com/morganconnors/SEC-335-215/wiki/DNS-Enumeration)  
+[Password cracking](https://github.com/morganconnors/SEC-335-215/wiki/Password-Cracking)  
