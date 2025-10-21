@@ -37,3 +37,26 @@ In /etc/shadow, the `$6` value at the start of the hash indicates which hashing 
 ## Deliverable 5
 > Deliverable 5. Let's see if you can reverse engineer the shadow file using python. The grayed out area has the plaintext password for gandalf. In the clear text part, you can see the rounds and the salt. Provide a screenshot similar to the one below. Use Boromir or Galadriel's shadow entry
 
+<img width="1507" height="269" alt="image" src="https://github.com/user-attachments/assets/f25822cf-8fd7-44bf-ae3f-b29e23815699" />
+
+## Deliverable 6
+> Deliverable 6. Crack at least one of the hashes using hashcat and show the result in a screenshot similar to the one below:
+
+
+## Deliverable 7
+> Deliverable 7. Start a text or csv or markdown file similar to the one below. Include your successful guesses from Week 5 as well as the cracks from this week. We will need this data in our future adventures. A listing or screenshot of all your acquired passwords. This type of material is normally called "loot" in hacker parlance. Documenting uncracked hashes is also a great idea. You may have better luck cracking them as you learn more about your target or decide to crack on a real workstation instead of a kali vm.
+
+[Link](https://github.com/morganconnors/SEC-335-215/tree/main/loot)
+
+## Deliverable 8
+> Deliverable 8. Develop your own password cracking content page within your tech-journal or extend the password guessing content already created. You can include both tools in this page or create a page per tool. Provide associated links.
+Document the following:
+> 
+>     How to grab password hashes, Can you extend the example to grab only those shadow accounts that have a hash? Some lines don't even have a hash.
+>     The format of the shadow file, with emphasis on username, algorithm, salt and hash.  
+>     The use of unshadow
+>     Cracking with john
+>     Cracking with hashcat
+>     Make sure to understand how the algorithm within the shadow file relates with the flags you may need to pass to the program. Find a good reference that relates the code in the shadow file ($6$ or other) to the algorithm. Link to that.
+
+[Link](https://github.com/morganconnors/SEC-335-215/wiki/Password-Cracking)
