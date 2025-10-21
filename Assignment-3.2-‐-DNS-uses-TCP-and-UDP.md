@@ -17,3 +17,7 @@
 
 ## Deliverable 3
 
+Wireshark --> Right click --> Follow --> TCP Stream
+
+<img width="1594" height="1118" alt="image" src="https://github.com/user-attachments/assets/55d0bc41-4300-4cac-8f90-10ce138606e7" />
+
