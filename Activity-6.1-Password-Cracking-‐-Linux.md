@@ -60,3 +60,8 @@ Document the following:
 >     Make sure to understand how the algorithm within the shadow file relates with the flags you may need to pass to the program. Find a good reference that relates the code in the shadow file ($6$ or other) to the algorithm. Link to that.
 
 [Link](https://github.com/morganconnors/SEC-335-215/wiki/Password-Cracking)
+
+## Deliverable 9
+> Deliverable 9. As always, reflect on this lab and any challenges or areas you are not clear on. What do you think about password generators and managers now?
+
+This was fine, if not a bit tedious or boring because of waiting. I still think password managers are good.
