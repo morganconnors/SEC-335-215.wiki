@@ -15,6 +15,9 @@
 **Week 5**  
 [Assignment 5.1](https://github.com/morganconnors/SEC-335-215/wiki/Lab-5.1:-Password%E2%80%90Guessing)
 
+**Week 6**  
+[Activity 6.0](https://github.com/morganconnors/SEC-335-215/wiki/Activity-6.0-Pre%E2%80%90Lab-Password-Cracking)  
+[Activity 6.1](https://github.com/morganconnors/SEC-335-215/wiki/Activity-6.1-Password-Cracking-%E2%80%90-Linux)  
 
 
 **Extras**  
