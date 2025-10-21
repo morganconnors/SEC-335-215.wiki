@@ -19,6 +19,10 @@
 [Activity 6.0](https://github.com/morganconnors/SEC-335-215/wiki/Activity-6.0-Pre%E2%80%90Lab-Password-Cracking)  
 [Activity 6.1](https://github.com/morganconnors/SEC-335-215/wiki/Activity-6.1-Password-Cracking-%E2%80%90-Linux)  
 
+**Week 7**
+[Activity 7.1](https://github.com/morganconnors/SEC-335-215/wiki/Lab-7.1-%E2%80%90-Exploiting-Pippin)  
+[Assignment 7.1](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-7.1-Webshells)  
+
 
 **Extras**  
 [nmap](https://github.com/morganconnors/SEC-335-215/wiki/nmap)  
