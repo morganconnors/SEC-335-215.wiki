@@ -34,6 +34,8 @@ In /etc/shadow, the `$6` value at the start of the hash indicates which hashing 
 
 <img width="1036" height="180" alt="image" src="https://github.com/user-attachments/assets/961630b6-8732-4130-8667-ed21e1ad903a" />
 
+<img width="671" height="184" alt="image" src="https://github.com/user-attachments/assets/e70f8e56-b327-4cf6-b3ca-f81186046978" />
+
 ## Deliverable 5
 > Deliverable 5. Let's see if you can reverse engineer the shadow file using python. The grayed out area has the plaintext password for gandalf. In the clear text part, you can see the rounds and the salt. Provide a screenshot similar to the one below. Use Boromir or Galadriel's shadow entry
 
@@ -42,6 +44,7 @@ In /etc/shadow, the `$6` value at the start of the hash indicates which hashing 
 ## Deliverable 6
 > Deliverable 6. Crack at least one of the hashes using hashcat and show the result in a screenshot similar to the one below:
 
+<img width="892" height="348" alt="image" src="https://github.com/user-attachments/assets/eae25f97-1490-43e6-a98f-1d07e6afb9ea" />
 
 ## Deliverable 7
 > Deliverable 7. Start a text or csv or markdown file similar to the one below. Include your successful guesses from Week 5 as well as the cracks from this week. We will need this data in our future adventures. A listing or screenshot of all your acquired passwords. This type of material is normally called "loot" in hacker parlance. Documenting uncracked hashes is also a great idea. You may have better luck cracking them as you learn more about your target or decide to crack on a real workstation instead of a kali vm.
