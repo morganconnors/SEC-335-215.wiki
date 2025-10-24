@@ -1,36 +1,33 @@
 # Deliverables
 
 ## Deliverable 1 
+> Deliverable 1: Provide a screenshot of your own /etc/passwd dump similar to the one below
 
-> Deliverable 1. Provide screenshots of open ports, their services and versions.
+Created php listener:  
+<img width="919" height="88" alt="image" src="https://github.com/user-attachments/assets/c735b62c-aee6-4700-9944-95a3afef7e05" />
+
+Exploited:  
+<img width="788" height="603" alt="image" src="https://github.com/user-attachments/assets/5597adb8-f208-4ab4-ada8-9459581dea05" />
+
 
 ## Deliverable 2
-> Deliverable 2. Provide screenshots of the services as they respond to client applications like web browsers and command line clients.
+> Deliverable 2. Continuing your use of curl or your webbrowser and webshell, get/do the following:
+> ●   IP Address Information
 
-## Deliverable 3
-> Deliverable 3. Have you found any of the services particularly interesting? Please explain using annotated screenshots and brief captions or descriptions.
+<img width="1014" height="314" alt="image" src="https://github.com/user-attachments/assets/27c1ebd7-525d-48f1-9ea5-e7bdbeaa87f8" />
 
-## Deliverable 4
-> Deliverable 4. Upload a test file (give it a distinctive Safe for Work name) and provide proof that you've done so in the form of screenshots of commands and output.
+> ●   Current User
 
-## Deliverable 5
-> Deliverable 5. Provide evidence of remote code execution such that you can output the systems /etc/passwd file. How did you do this?  Are there any accounts of interest? (At this point you should at least have the privileges of the attacked service)
+<img width="624" height="136" alt="image" src="https://github.com/user-attachments/assets/4265b0e2-c74a-4c88-9941-76f61da54551" />
 
-## Deliverable 6
-> Deliverable 6. What did you find and how did you find it?  Can you leverage this data to your advantage?  
+> ●   Try using your webshell and echo to create a script.sh file that has an arbitrary command in it.
 
-## Deliverable 7
-> Deliverable 7. You should be able to get into pippin as an authorized user. Provide a screenshot showing your session and cat the user-flag.
+<img width="824" height="138" alt="image" src="https://github.com/user-attachments/assets/9c61e507-409a-42f5-9219-a15c9e381ac3" />
 
-## Challenge
-> Challenge: can you use your malicious upload to provide a reverse shell to your kali system running in the context of the apache user?
+> ●   Change script.sh to executable
 
-## Deliverable 8
-> Deliverable 8. Enumerate this internal data source to determine where and in what fields useful data might exist. You very likely learned about this system in SYS255,265 and SEC260. Break out your old notes and get on with it. Describe what you found. In the end, you are looking for a new identity and a credential.
+<img width="709" height="117" alt="image" src="https://github.com/user-attachments/assets/4bca11c8-6b54-480b-a707-45cefd27773b" />
 
-## Deliverable 9
-> Deliverable 9. The credentials you've found are not terribly useful by themselves, you will need to use advanced hash cracking techniques to get what you need. There are very few references on how to get this done, but the following link
-> Links to an external site. might push you in the right direction. 
+> ●   Run your script.sh file…here's an example:
 
-## Deliverable 10
-> Deliverable 10. Tech Journal and Reflection.  
+<img width="614" height="136" alt="image" src="https://github.com/user-attachments/assets/ceb4a7d1-d692-4ffb-94d2-3e9407c476cc" />
