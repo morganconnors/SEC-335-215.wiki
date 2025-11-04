@@ -23,9 +23,9 @@
 [Activity 7.1](https://github.com/morganconnors/SEC-335-215/wiki/Lab-7.1-%E2%80%90-Exploiting-Pippin)  
 [Assignment 7.1](https://github.com/morganconnors/SEC-335-215/wiki/Assignment-7.1-Webshells)  
 
-**Week 8**
-[Activity 8.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-8.1-%E2%80%90-Weevely)
-[Activity 8.2](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-8.2-%E2%80%90-Reverse-Shells)
+**Week 8**  
+[Activity 8.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-8.1-%E2%80%90-Weevely)  
+[Activity 8.2](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-8.2-%E2%80%90-Reverse-Shells)  
 
 **Extras**  
 [nmap](https://github.com/morganconnors/SEC-335-215/wiki/nmap)  
