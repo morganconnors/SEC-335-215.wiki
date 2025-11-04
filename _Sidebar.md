@@ -27,6 +27,12 @@
 [Activity 8.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-8.1-%E2%80%90-Weevely)  
 [Activity 8.2](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-8.2-%E2%80%90-Reverse-Shells)  
 
+**Week 9**  
+[Activity 9.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-9.1-SQLi-Review)  
+[Lab 9.2](https://github.com/morganconnors/SEC-335-215/wiki/Lab-9.2-%E2%80%90-Exploiting-Gloin)  
+
+
+
 **Extras**  
 [nmap](https://github.com/morganconnors/SEC-335-215/wiki/nmap)  
 [DNS Enumeration](https://github.com/morganconnors/SEC-335-215/wiki/DNS-Enumeration)  
