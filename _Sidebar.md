@@ -33,7 +33,7 @@
 
 **Week 10**  
 [Activity 10.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-10.1-%E2%80%90-Linux-%E2%80%90-Permission-Vulnerabilities)  
-[Lab 10.2]()  
+[Lab 10.2](https://github.com/morganconnors/SEC-335-215/wiki/Lab-10.2-%E2%80%90-Exploiting-Nancurinir)  
 
 **Week 11**  
 [Activity 11.1]()  
