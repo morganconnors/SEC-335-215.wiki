@@ -31,6 +31,15 @@
 [Activity 9.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-9.1-SQLi-Review)  
 [Lab 9.2](https://github.com/morganconnors/SEC-335-215/wiki/Lab-9.2-%E2%80%90-Exploiting-Gloin)  
 
+**Week 10**  
+[Activity 10.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-10.1-%E2%80%90-Linux-%E2%80%90-Permission-Vulnerabilities)  
+[Lab 10.2]()  
+
+**Week 11**  
+[Activity 11.1]()  
+
+**Final Pentest Report**  
+[Final]()
 
 
 **Extras**  
