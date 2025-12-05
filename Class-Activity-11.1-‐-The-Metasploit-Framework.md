@@ -64,8 +64,10 @@ run
 
 <img width="632" height="112" alt="{E1073605-FDF0-468B-9F9B-E1D4C138F799}" src="https://github.com/user-attachments/assets/39dfd9b0-8922-45bb-a15f-a3ef59ecf34d" />
 
+run shell to show foothold
 
-
-
+<img width="562" height="208" alt="{0317AECF-7845-47B6-B0D3-38C1ECA20B28}" src="https://github.com/user-attachments/assets/300f7b49-3fb3-4bcf-8014-b836135992d6" />
 
 > Deliverable 3. Document Metasploit usage to include Exploit selection, Payload selection and the other SET instructions required to get your exploits and metasploit sessions to work. Reflect on this activity and compare the relative merits of exploiting with the frameworks as compared to your hand crafted exploits.
+
+Metasploit is a pretty quick and easy tool to use. instead of manually trying to find exploitable services like a vulnerable mysql server, I am able to just search for a version of a service and see if it has something I can use to exploit the service.
