@@ -36,7 +36,7 @@
 [Lab 10.2](https://github.com/morganconnors/SEC-335-215/wiki/Lab-10.2-%E2%80%90-Exploiting-Nancurinir)  
 
 **Week 11**  
-[Activity 11.1]()  
+[Activity 11.1](https://github.com/morganconnors/SEC-335-215/wiki/Class-Activity-11.1-%E2%80%90-The-Metasploit-Framework)  
 
 **Final Pentest Report**  
 [Final]()
